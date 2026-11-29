@@ -334,6 +334,7 @@ We run Meta ads end-to-end and feed every lead directly into your CRM with autom
 
 ## More free tools from us
 
+- **[Kenji Free Websites](https://github.com/yousiful/kenji-free-websites)**: build free sites for local businesses with no website and earn monthly as a Kenji affiliate. Guide in 7 languages.
 - **[Kenji Clip Engine](https://github.com/yousiful/kenji-clip-engine)**: turn any YouTube video into captioned vertical clips and post them everywhere through Kenji.
 - **[No-Website Finder](https://github.com/yousiful/no-website-finder)**: find local businesses on Google Maps with no website and push them into Kenji to pitch.
 - **[Reel Editing Toolkit](https://github.com/yousiful/reel-editing-toolkit)**: our full animated reel pipeline.
